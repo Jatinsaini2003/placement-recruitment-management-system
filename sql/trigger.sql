@@ -1,0 +1,1 @@
+update_application_status trigger
